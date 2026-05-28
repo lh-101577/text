@@ -1,0 +1,9 @@
+.\25-freertos\ring_buffer.o: ..\5-Libs\ring_buffer\ring_buffer.c
+.\25-freertos\ring_buffer.o: ../4-include/errmo.h
+.\25-freertos\ring_buffer.o: ../5-Libs/libs.h
+.\25-freertos\ring_buffer.o: ../4-include/config.h
+.\25-freertos\ring_buffer.o: ../5-Libs/./printf/printf.h
+.\25-freertos\ring_buffer.o: D:\Keil_v5\MDK\ARM\ARMCC\Bin\..\include\stdio.h
+.\25-freertos\ring_buffer.o: ../5-Libs/./ring_buffer/ring_buffer.h
+.\25-freertos\ring_buffer.o: D:\Keil_v5\MDK\ARM\ARMCC\Bin\..\include\stdlib.h
+.\25-freertos\ring_buffer.o: D:\Keil_v5\MDK\ARM\ARMCC\Bin\..\include\string.h
